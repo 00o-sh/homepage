@@ -68,5 +68,17 @@
   },
   "optionalDependencies": {
     "osx-temperature-sensor": "^1.0.8"
+  },
+  "pnpm": {
+    "overrides": {
+      "buffer": "npm:@unabandoned/buffer@^6.0.9",
+      "color": "npm:@unabandoned/color@^5.2.0",
+      "color-convert": "npm:@unabandoned/color-convert@^3.3.0",
+      "color-string": "npm:@unabandoned/color-string@^2.3.0",
+      "prism-react-renderer": "npm:@unabandoned/prism-react-renderer@^3.0.0",
+      "readable-stream": "npm:@unabandoned/readable-stream@^4.9.0",
+      "string_decoder": "npm:@unabandoned/string_decoder@^1.4.4",
+      "xml-js": "npm:@unabandoned/xml-js@^3.0.0"
+    }
   }
 }
