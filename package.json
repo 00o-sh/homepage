@@ -78,7 +78,10 @@
       "prism-react-renderer": "npm:@unabandoned/prism-react-renderer@^3.0.0",
       "readable-stream": "npm:@unabandoned/readable-stream@^4.9.0",
       "string_decoder": "npm:@unabandoned/string_decoder@^1.4.4",
-      "xml-js": "npm:@unabandoned/xml-js@^3.0.0"
+      "xml-js": "npm:@unabandoned/xml-js@^3.0.0",
+      "debug": "npm:@unabandoned/debug@^5.0.0",
+      "http-errors": "npm:@unabandoned/http-errors@^3.0.0",
+      "mime-types": "npm:@unabandoned/mime-types@^4.0.0"
     }
   }
 }
