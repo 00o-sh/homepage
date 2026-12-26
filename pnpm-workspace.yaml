@@ -2,7 +2,7 @@ packages:
   - .
 
 allowBuilds:
-  '@tailwindcss/oxide': true
+  "@tailwindcss/oxide": true
   core-js: false
   cpu-features: false
   esbuild: false
@@ -13,7 +13,28 @@ allowBuilds:
   unrs-resolver: true
 
 onlyBuiltDependencies:
-  - '@tailwindcss/oxide'
+  - "@tailwindcss/oxide"
   - osx-temperature-sensor
   - protobufjs
   - sharp
+
+overrides:
+  "buffer": npm:@unabandoned/buffer@^6.0.9
+  "color": npm:@unabandoned/color@^5.2.0
+  "color-convert": npm:@unabandoned/color-convert@^3.3.0
+  "color-string": npm:@unabandoned/color-string@^2.3.0
+  "prism-react-renderer": npm:@unabandoned/prism-react-renderer@^3.0.0
+  "readable-stream": npm:@unabandoned/readable-stream@^4.9.0
+  "string_decoder": npm:@unabandoned/string_decoder@^1.4.4
+  "xml-js": npm:@unabandoned/xml-js@^3.0.0
+
+# Our own packages, pinned to exact versions, so pnpm's one-day wait doesn't hold them back.
+minimumReleaseAgeExclude:
+  - "@unabandoned/buffer@6.0.9"
+  - "@unabandoned/color-convert@3.3.0"
+  - "@unabandoned/color-string@2.3.0"
+  - "@unabandoned/color@5.2.0"
+  - "@unabandoned/events@3.3.8"
+  - "@unabandoned/prism-react-renderer@3.0.0"
+  - "@unabandoned/readable-stream@4.9.0"
+  - "@unabandoned/xml-js@3.0.0"
