@@ -22,7 +22,7 @@ vi.mock("utils/logger", () => ({
   default: () => logger,
 }));
 
-vi.mock("systeminformation", () => ({ default: si }));
+vi.mock("systeminformation", () => si);
 
 import handler from "pages/api/widgets/resources";
 

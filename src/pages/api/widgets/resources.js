@@ -1,4 +1,4 @@
-import si from "systeminformation";
+import * as si from "systeminformation";
 
 import { withAuth } from "utils/auth";
 import createLogger from "utils/logger";
